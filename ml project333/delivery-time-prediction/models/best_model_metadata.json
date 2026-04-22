@@ -1,0 +1,6 @@
+{
+  "model_name": "Linear Regression",
+  "target_column": "delivery_time_min",
+  "model_type": "sklearn",
+  "model_filename": "best_model.joblib"
+}

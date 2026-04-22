@@ -1,0 +1,5 @@
+1. Delivery time generally increases as delivery distance increases.
+2. High traffic and stormy or rainy weather create noticeably longer delivery times.
+3. Peak-hour orders show higher delays because traffic and preparation time are both elevated.
+4. Courier experience helps reduce time slightly, especially for medium-distance orders.
+5. Preparation time is strongly related to final delivery duration because it contributes directly to total order completion time.

@@ -1,0 +1,31 @@
+{
+  "best_model_name": "Linear Regression",
+  "metrics": {
+    "Linear Regression": {
+      "MAE": 3.9367388220885275,
+      "MSE": 25.110633779951513,
+      "RMSE": 5.01105116516999,
+      "R2": 0.9042367363144819
+    },
+    "KNN Regressor": {
+      "MAE": 5.663870661428041,
+      "MSE": 49.21902518691523,
+      "RMSE": 7.015627212652852,
+      "R2": 0.8122956780532593
+    },
+    "Decision Tree Regressor": {
+      "MAE": 5.753323941507598,
+      "MSE": 52.750808157631084,
+      "RMSE": 7.262975158819634,
+      "R2": 0.7988266805413479
+    },
+    "Support Vector Regressor": {
+      "MAE": 4.0999406608439966,
+      "MSE": 28.321902163627517,
+      "RMSE": 5.321832594476034,
+      "R2": 0.8919900704722019
+    }
+  },
+  "ann_status": "skipped: TensorFlow is unavailable in this environment. Use Python 3.11 or 3.12 to train the ANN model.",
+  "comparison_table_path": "C:\\Users\\Rohan Kumar\\OneDrive\\Desktop\\ml project333\\delivery-time-prediction\\reports\\model_comparison.csv"
+}

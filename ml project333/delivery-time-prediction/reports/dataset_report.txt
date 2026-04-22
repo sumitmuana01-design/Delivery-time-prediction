@@ -1,0 +1,48 @@
+Dataset Sample Records
+======================
+ delivery_distance_km weather traffic_level vehicle_type  preparation_time_min  courier_experience_yrs  order_hour day_of_week  is_peak_hour  delivery_time_min
+                 5.67  Cloudy           Low      Scooter                 17.83                    1.02           9     Tuesday             0              41.20
+                 5.13   Rainy          High         Bike                 17.88                    3.51          19   Wednesday             1              66.02
+                 8.29   Sunny        Medium         Bike                 18.47                    5.35          17     Tuesday             0              53.46
+                 3.43  Cloudy          High          Car                 25.49                    5.34          14    Thursday             0              61.89
+                 6.44   Foggy           NaN          Car                 15.95                    7.58          14      Friday             0              55.98
+                 8.44  Cloudy        Medium          Car                 18.70                    9.21          20     Tuesday             1              70.58
+                 3.51   Foggy        Medium      Scooter                  8.35                    8.43           9   Wednesday             0              48.80
+                 4.66  Stormy           Low      Scooter                 17.41                    7.00          18      Sunday             0              58.44
+                 2.69   Sunny          High         Bike                 20.36                    4.44          11      Monday             0              40.87
+                 8.46  Cloudy           Low         Bike                 23.31                    3.30           9    Thursday             0              65.23
+
+Dataset Info
+============
+<class 'pandas.DataFrame'>
+RangeIndex: 1525 entries, 0 to 1524
+Data columns (total 10 columns):
+ #   Column                  Non-Null Count  Dtype  
+---  ------                  --------------  -----  
+ 0   delivery_distance_km    1525 non-null   float64
+ 1   weather                 1500 non-null   str    
+ 2   traffic_level           1498 non-null   str    
+ 3   vehicle_type            1500 non-null   str    
+ 4   preparation_time_min    1493 non-null   float64
+ 5   courier_experience_yrs  1507 non-null   float64
+ 6   order_hour              1525 non-null   int64  
+ 7   day_of_week             1525 non-null   str    
+ 8   is_peak_hour            1525 non-null   int64  
+ 9   delivery_time_min       1525 non-null   float64
+dtypes: float64(4), int64(2), str(4)
+memory usage: 151.8 KB
+
+
+Summary Statistics
+==================
+                         count unique      top freq       mean       std   min    25%    50%    75%    max
+delivery_distance_km    1525.0    NaN      NaN  NaN   5.925469  3.202645   0.8   3.57   5.19   7.65   20.0
+weather                   1500      5    Sunny  590        NaN       NaN   NaN    NaN    NaN    NaN    NaN
+traffic_level             1498      3   Medium  677        NaN       NaN   NaN    NaN    NaN    NaN    NaN
+vehicle_type              1500      3     Bike  602        NaN       NaN   NaN    NaN    NaN    NaN    NaN
+preparation_time_min    1493.0    NaN      NaN  NaN  18.813248  5.403603   6.0  15.15  18.89  22.46  37.14
+courier_experience_yrs  1507.0    NaN      NaN  NaN   4.723776  2.278314   0.5   3.15   4.69   6.15  14.76
+order_hour              1525.0    NaN      NaN  NaN  15.085246  4.326331   8.0   11.0   15.0   19.0   22.0
+day_of_week               1525      7  Tuesday  242        NaN       NaN   NaN    NaN    NaN    NaN    NaN
+is_peak_hour            1525.0    NaN      NaN  NaN   0.331148   0.47078   0.0    0.0    0.0    1.0    1.0
+delivery_time_min       1525.0    NaN      NaN  NaN  60.081148  17.73137  15.0  47.16  58.18  71.23  120.0
